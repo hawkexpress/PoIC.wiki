@@ -1,0 +1,134 @@
+このマニュアルを書く際に参考にした資料。
+
+== 書籍・文献 ==
+[[Image:186430661_40d82ff238_m.jpg|thumb|240px|参考資料]]
+'''カードと生産性（カード五書）'''
+* [http://www.amazon.co.jp/gp/product/4004150930?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=4004150930 知的生産の技術, 梅棹忠夫 (Umesao Tadao), 岩波書店, 1969.]
+* [http://www.amazon.co.jp/gp/product/4061158368?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=4061158368 知的生活の方法, 渡部昇一 (Watanabe Shoichi), 講談社, 1976/2001. ]
+* [http://www.amazon.co.jp/gp/product/4061157272?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=4061157272" 考える技術・書く技術, 板坂元 (Itasaka Gen), 講談社, 1973/2001.]
+* [http://www.amazon.co.jp/gp/product/4121001362?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=4121001362 発想法—創造性開発のために, 川喜田二郎 (Kawakita Jiro), 中央公論社, 1967.]
+* [http://www.amazon.co.jp/gp/product/0142000280?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=0142000280 Getting Things DONE: The Art of Stress-Free Productivity, David Allen, Penguin USA, 2001.]
+** (副読本として) [http://www.amazon.co.jp/gp/product/4576060732?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=4576060732 ストレスフリーの仕事術, デビッド・アレン, 田口 元（訳）, 二見書房, 2006.]
+
+'''時系列による情報整理'''
+* [http://www.amazon.co.jp/gp/product/4121011597?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=4121011597 「超」整理法, 野口悠紀雄 (Noguchi Yukio), 中央公論社, 1993.]
+* [http://www.amazon.co.jp/gp/product/4102202110?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=4102202110 ハイ・フィデリティ, ニック ホーンビィ, 新潮社, 1999.]
+
+'''脳生理学・認知心理学'''
+* [http://www.amazon.co.jp/gp/product/4106100037?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=4106100037 バカの壁, 養老孟司 (Yoro Takeshi), 新潮社, 2003.]
+* [http://www.amazon.co.jp/gp/product/4106101157?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=4106101157 「裸のサル」の幸福論, デズモンド・モリス (Desmond Morris), 新潮社, 2005.]
+* [http://www.amazon.co.jp/gp/product/478850815X?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=478850815X ワーキングメモリ―脳のメモ帳, 苧阪 満里子, 新曜社, 2002.]
+
+'''問題解決のアプローチ'''
+* [http://www.amazon.co.jp/gp/product/4105197029?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=4105197029 センス・オブ・ワンダー, レイチェル・L. カーソン (Rachel L. Carson), 新潮社, 1996.]
+* [http://www.amazon.co.jp/gp/product/4837956076?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=4837956076 考える力をつける哲学の本, ルー・マリノフ (Lou Marinoff), 三笠書房, 2002.]
+* [http://www.amazon.co.jp/gp/product/4621045938?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=4621045938 いかにして問題をとくか, ジョージ・ポリア (George Polya), 丸善, 1999.]
+* [http://www.h-yamaguchi.net/2006/07/jobs_2f1c.html スティーブ・ジョブス (Steve Jobs), スタンフォード大学学位授与式でのスピーチ（山口浩訳）, 2005.]
+** [http://www.youtube.com/watch?v=D1R-jKKp3NA スピーチの映像 @ YouTube.]
+* [http://www5.ocn.ne.jp/~shinya91/ データマイニングの宝箱, 石川慎也 (Ishikawa Shin'ya), 2002.]
+* [http://www.kdnuggets.com/gpspubs/aimag-kdd-overview-1996-Fayyad.pdf From Data Mining to Knowledge Discovery in Databases, Usama Fayyad, Gregory Piatetsky-Shapiro, and Padhraic Smyth, 1996].
+
+'''複雑系・べき乗則'''
+* [http://www.amazon.co.jp/gp/product/4061493280?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=4061493280 「複雑系」とは何か, 吉永良正, 講談社, 1996.]
+* [http://www.amazon.co.jp/gp/product/4871885607?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=4871885607 複雑系入門―知のフロンティアへの冒険, 井庭 崇, 福原 義久, NTT出版, 1998.]
+* [http://www.amazon.co.jp/gp/product/4130650564?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=4130650564 地震―その本性をさぐる, 茂木 清夫, 東京大学出版会, 1981.]
+* [http://scitation.aip.org/getabs/servlet/GetabsServlet?prog=normal&id=AJPIAS000061000004000329000001&idtype=cvips&gifs=yes Self-organized criticality: An experiment with sandpiles, Sara K. Grumbacher, Karen M. McEwen, Douglas A. Halverson, D. T. Jacobs, and John Lindner, American Journal of Physics, 61, 4, pp. 329-335, 1993].
+* [http://web.mit.edu/newsoffice/2003/powerlaw.html Stock trade patterns could predict financial earthquakes, Xavier Gavaix, MIT news, May 14, 2003].
+
+'''さらに知りたい人のために'''
+* [http://www.amazon.co.jp/gp/product/4062573849?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=4062573849 マックスウェルの悪魔―確率から物理学へ, 都筑 卓司, 講談社, 2002.]
+* [http://www.amazon.co.jp/gp/product/4152085282?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=4152085282 歴史の方程式―科学は大事件を予知できるか, マーク・ブキャナン, 早川書房, 2003.]
+* [http://www.amazon.co.jp/gp/product/4794213859?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=4794213859 複雑な世界、単純な法則 ネットワーク科学の最前線,  マーク・ブキャナン, 草思社, 2005.]
+* [http://www.amazon.co.jp/gp/product/4875021240?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=4875021240 自己組織化する宇宙―自然・生命・社会の創発的パラダイム, エリッヒ・ヤンツ, 工作舎, 1986.]
+* [http://www.amazon.co.jp/gp/product/4622025426?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=4622025426 存在から発展へ―物理科学における時間と多様性, イリヤ・プリゴジン, みずず書房, 1984.]
+* [http://www.amazon.co.jp/gp/product/4622016672?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=4622016672 科学革命の構造, トーマス・クーン, みすず書房, 1971/01.]
+* [http://www.amazon.co.jp/gp/product/4480842527/ref=as_li_ss_tl?ie=UTF8&tag=pileofinde-22&linkCode=as2&camp=247&creative=7399&creativeASIN=4480842527 タオ―老子, 加島 祥造, 筑摩書房, 2000/03.]
+
+== Weblog ==
+* [http://www.43folders.com/ 43 Folders, Merlin Mann]
+** [http://www.43folders.com/2004/09/03/introducing-the-hipster-pda/ Introducing the Hipster PDA]
+* [http://davidseah.com/ Better life through new media, David Seah]
+** [http://davidseah.com/archives/2006/12/14/compact-calendar-for-2007/ Compact calender for 2007]
+* [http://vielmetti.typepad.com/ Vacuum, Edward Vielmetti]
+** [http://vielmetti.typepad.com/vacuum/2006/10/noguchi_filing_.html Noguchi filing system on index cards from hawkexpress]
+
+* [http://scribbler.cocolog-nifty.com/ 野ざらし亭, 野ざらし亭]
+** [http://scribbler.cocolog-nifty.com/blog_folder/2007/11/43folders_43tab_dda7.html 43Folders ならぬ 43Tabs]
+**  [http://scribbler.cocolog-nifty.com/blog_folder/2008/02/poic_5f2c.html PoIC 用ポーチ]
+
+* [http://epen.blog3.fc2.com/ ★レザークラフトを少し, レザークラフトマン]
+** [http://epen.blog3.fc2.com/blog-entry-110.html レザークラフトで情報カードケースの作り方。GTD「シードポッド」]
+
+* [http://blog.goo.ne.jp/nan_mys/ 軟式ミステリ部log, よたろう]
+** [http://blog.goo.ne.jp/nan_mys/e/86ec5fa51ae4dfad562de207cbf3de9f PoIC クイックスタート]
+
+* [http://gadget.cre8system.jp/gtd/ eXtreme Gadget, 太田憲治]
+** [http://gadget.cre8system.jp/gtd/ GTD+R]
+
+*  [http://waytomemomaster.cocolog-nifty.com/ メモの達人への遥かなる道のり, マックライド]
+** [http://waytomemomaster.cocolog-nifty.com/blog/2008/02/poic_ec90.html マイPoIC（アイコン）]
+** [http://waytomemomaster.cocolog-nifty.com/blog/2008/03/post_8ffc.html マイPoIC（タグ）]
+** [http://waytomemomaster.cocolog-nifty.com/blog/2008/03/post_719d.html 最初はメモのためのメモ]
+**  [http://waytomemomaster.cocolog-nifty.com/blog/2008/05/post_c72b.html マイPoIC（メインツール）]
+
+* [http://d.hatena.ne.jp/fox_k/ うらふぉくかふ日記, ふぉくかふ]
+** [http://d.hatena.ne.jp/fox_k/20080202 オリジナルペンホルダーfor測量野帳]
+** [http://d.hatena.ne.jp/fox_k/20080218 最近の PoIC]
+** [http://d.hatena.ne.jp/fox_k/20080225 タイムスタンパー]
+
+* [http://works4life.jp/ works4Life season V, nomico]
+** [http://works4life.jp/2008/02/elastic-time/ ハチドリの時間、クジラの時間]
+** [http://works4life.jp/2008/03/gtd-as-datawarehouse/ データウェアハウスとしてのGTD]
+** [http://works4life.jp/2008/03/apply-poic-to-gtd/ PoICの再生産サイクルのGTDシステムでの取り扱い方]
+** [http://works4life.jp/2008/03/poic-and-gtd-as-theory/ 理論としてのGTDとPoiC]
+
+== 2ちゃんねる ==
+'''文房具板'''
+* [http://pileofindexcards.org/backup/1021438965.thread.html 情報カードについて語るスレ] (dat）
+* [http://pileofindexcards.org/backup/1161899944.thread.html 情報カードについて語るスレ 2] (dat)
+* [http://hobby11.2ch.net/test/read.cgi/stationery/1190875727/l50 情報カードについて語るスレ 3] (現行)
+* [http://hobby11.2ch.net/test/read.cgi/stationery/1139121743/l50 ☆日本野帳の会☆（コクヨ・手帳・万年筆・インク）]
+
+'''生活板'''
+* [http://life8.2ch.net/test/read.cgi/kankon/1173209818/ 【GTD】ライフハック Part3【Life Hack】] (dat落ち)
+
+== Flickr ==
+'''Group'''
+* [http://www.flickr.com/groups/gettingthingsdone/ Getting Things Done]
+* [http://www.flickr.com/groups/indexcards/ Index cards]
+* [http://www.flickr.com/groups/pileofindexcards/ PoIC : Pile of Index Cards]
+
+'''Photoset'''
+* [http://www.flickr.com/photos/jazzmasterson/sets/48077/ Getting Things Done with Index Cards, Jazzmasterson, 2004.]
+* [http://www.flickr.com/photos/jazzmasterson/sets/873461/ Getting Things Done with Indexcards 2.0, Jazzmasterson, 2005.]
+* [http://www.flickr.com/photos/sempai/sets/72057594071695110/ Emory's Hipster PDA, Rewl, 2006.]
+* [http://www.flickr.com/photos/16932577@N00/sets/72157594532133094/ Making of my icPod, Akiyo, 2007].
+* [http://www.flickr.com/photos/chubb3/sets/872848/ Bookwarm & Stationeries, Chica_Chubb, 2006].
+
+'''Photos'''
+* [http://www.flickr.com/photos/shirouto/ s_h_i_r_o_u_t_o]
+** [http://www.flickr.com/photos/shirouto/2059161788/ Old 3×5 Cards Box]
+** [http://www.flickr.com/photos/shirouto/458549045/ Electronic Time Stamp]
+* [http://www.flickr.com/photos/ayalan/ Ayalan]
+** [http://www.flickr.com/photos/ayalan/317935656/ datestamp]
+* [http://www.flickr.com/photos/901pm/1857589418/ ta]
+** [http://www.flickr.com/photos/901pm/1857589418/ Shachihata X Stamper]
+
+== @gihyo.jp -技術評論社連載- ==
+* [http://gihyo.jp/lifestyle/serial/01/poic PoIC : 情報カードの積み重ね]
+** [http://gihyo.jp/lifestyle/serial/01/poic/0001 第1回　PoICとは何か？]
+** [http://gihyo.jp/lifestyle/serial/01/poic/0002 第2回　PoICの道具]
+** [http://gihyo.jp/lifestyle/serial/01/poic/0003 第3回　情報カードの書き方]
+** [http://gihyo.jp/lifestyle/serial/01/poic/0004 第4回　時系列スタック法とタスクフォースの編成]
+** [http://gihyo.jp/lifestyle/serial/01/poic/0005 第5回　PoICを楽しく続けるコツ]
+
+* [http://gihyo.jp/lifestyle/serial/01/re-poic Re:PoIC～ライフハッカーのためのPoIC入門]
+** [http://gihyo.jp/lifestyle/serial/01/re-poic/0001 第1回　現在位置情報～PoICに至るまで]
+** [http://gihyo.jp/lifestyle/serial/01/re-poic/0002 第2回　PoIC入門～PoICの始め方]
+** [http://gihyo.jp/lifestyle/serial/01/re-poic/0003 第3回　ハンドリング・バイ・PoIC～PoICの理解]
+** [http://gihyo.jp/lifestyle/serial/01/re-poic/0004 第4回　GTDとPoIC～相補完する思考]
+** [http://gihyo.jp/lifestyle/serial/01/re-poic/0005 第5回　43Tabs～PoIC機能拡張]
+** [http://gihyo.jp/lifestyle/serial/01/re-poic/0006 第6回　PoIC++～プラットフォームの拡張]
+** [http://gihyo.jp/lifestyle/serial/01/re-poic/0007 第7回［最終回］Re:PoIC～Knowledge Navigator（ナレッジ・ナビゲーター）]
+
+<div align="right">[[PoIC を通じて見えたこと]] << [[メインページ]] >> [[引用コレクション]]</div>
