@@ -1,0 +1,43 @@
+私は「情報カード (Index Cards)」を使った情整整理・組織化の方法を、写真共有サイト Flickr において紹介してきました。このマニュアルは、写真だけでは伝えきれない方法論の細部を補うために作られました。
+
+== このマニュアルについて ==
+[[Image:189972891_ad817b8e66_m.jpg|thumb|240px|コレクトの情報カード 5x3 方眼（C-3532）]]
+このマニュアルでは、アナログメディアである情報カードを使って、自分の記録・アイディアおよび身の回りの情報を蓄積し、それを生産性の向上につなげていく方法（メソッド）を紹介します。このシステムおよびメソッドを、簡単に "'''PoIC'''" (Pile of Index Cards: 情報カードの積み重ね) と呼びます。PoIC は、「デジタル世代の私たちが、アナログの情報カードを使って何ができるの？」という問に対する、一つの答えです。
+
+このマニュアルは、当初、Flickr のフォトストリーム、および、英語版のブログとしてスタートし、その後、日本語版のマニュアルとして翻訳・再編集されたものです。PoIC に関するアイディアは、それ自体がすべて PoIC を使って収集・蓄積・再生産されたものです。
+
+このマニュアルから、あなたの生産性を向上させる「何か」を見つけていただければ、たいへん光栄です。
+
+<div align="right">[[User:Hawkexpress|PoIC の中の人 a.k.a Hawkexpress]]</div>
+
+== コメントと質問 ==
+このマニュアルに関する質問・コメント・提案・批判、なんでも歓迎いたします。下記までご連絡下さい。
+
+<CENTER>[mailto:takayuki.h.sugano(att)gmail.com takayuki.h.sugano(att)gmail.com]</CENTER>
+
+また、このサイトはリンクフリーです。以下の URL をご利用下さい。
+
+<CENTER>[http://pileofindexcards.org/wiki/ http://pileofindexcards.org/wiki/]</CENTER>
+
+== 謝辞 ==
+情報カードシステムの構築に際して、1960年代から1970年代にかけて日本で書かれた、[[参考資料|カードと生産性に関する本]]（梅棹氏、川喜田氏、渡部氏、板坂氏）から、多数のアイディアを取り込みました。これらの本は、デジタル世代の私たちにとっては、もはや「古典的」と言えるでしょう。しかし、その中には、生産性の向上に関する普遍の智慧があふれています。カードを使ったタスクの処理に関しては、[[参考資料|GTD]]（David Allen氏）からアイディアを得ました。また、時系列による情報整理は、[[参考資料|「超」整理法]]（野口氏）を参考にしました。私は巨人たちの肩の上に乗り、ほんのちょっとだけ遠くが見えたに過ぎません。先人たちの偉業に敬意を表します。
+
+[http://www.flickr.com/photos/hawkexpress/275215540/ Flickr] における Josh DiMauro 氏、Dave Gray 氏（米国 [http://www.xplane.com/ XPLANE] 社 CEO）、Edward Vielmetti 氏、Jamie Parks 氏、RJStew 氏との議論はこのマニュアルを書く上で、たいへん参考になりました。Thorsten von Plotho-Kettner 氏には、ブログを書くことを勧めていただきました。Robert Brook  氏には、flickr の写真を [http://creativecommons.org/ Creative Commons] にすることを勧めていただきました。彼のコメントは、PoIC のアイディアを世に広めるのにとても役立ちました。
+
+Erik Luden 氏には、ブログ、サーバの運営、ドメインの取得、そして PoIC に関する有用なアドバイスを受けました。現在のブログとウィキは、彼のアドバイスなしにはあり得ません。Jeniffer 氏、Sarah 氏、Felix 氏、Abdulla 氏、Rick 氏、Jeevs 氏には、ブログの記事に関して有用なコメントをいただきました。Leopard 氏、Gregkise 氏、John 氏、Ayalan 氏、David 氏、Alina Mikadze 氏、Kaj 氏、Picolin 氏には、世界の情報カードの違いに関する情報を寄せていただきました。[[Special:Listusers|エディター]]の皆さんには、私のつたない英語を直していただきました。
+
+PoIC のアイディアのいくつかは、２ちゃんねる・文房具板の[http://pileofindexcards.org/backup/1161899944.thread.html 情報カードについて語るスレ 2]（[http://yomogi.2ch.net/test/read.cgi/stationery/1315618494/ 現行5]）の議論の中で生まれました。このスレッドの参加者の皆さんには、マニュアルの日本語化を進めるにあたって、あたたかい声援と有用なコメントを多数いただきました。ここに感謝の意を表します。
+
+[http://scribbler.cocolog-nifty.com/ 野ざらし亭]さん、[http://epen.blog3.fc2.com/ レザークラフトマン]さん、[http://waytomemomaster.cocolog-nifty.com/ マックライド]さん、[http://works4life.jp/ nomico] さん、[http://d.hatena.ne.jp/fox_k/ ふぉくかふ]さん、[http://sukimacafe.seesaa.net/ toku] さん、[http://vedran-f.cocolog-nifty.com/blog/ たああんF] さん、[http://tadachi.txt-nifty.com/blog/ tadachi-net ]さん、[http://d.hatena.ne.jp/akizukid/ アキヅキダイスケ]さん、[http://puzhai.cocolog-nifty.com/zazhi/ 朴斎]さん、[http://next-action.net/ aki] さん、[http://blog.goo.ne.jp/ponkichi22 ponkichi] さん、[http://poic-kf33.blogspot.com/ kf] さんとのブログを通じた議論は、PoIC の意味や意義をより高い次元のものとしてくれました。ここに厚く御礼申し上げます。
+
+== このマニュアルの利用許諾契約 ==
+<center>'''PoIC マニュアル'''</center>
+<center>'''Copyright (C) 2006-2015  Takayuki "Hawk" Sugano'''</center>
+
+このサイトにおける私のすべての著作物を、[http://www.fsf.org/ フリーソフトウェア財団]発行の フリー文書利用許諾契約書 [http://www.gnu.org/licenses/fdl.html GNU FDL]（バージョン1.2かそれ以降から一つを選択）が定める条件の下で複製、頒布、あるいは改変することを許可します。
+
+PoIC に関するすべてのアイディアは「フリー」の「ソフトウェア」です。あなたは、このソフトウェアを[http://www.fsf.org/ フリーソフトウェア財団]発行の一般公衆利用許諾契約書 [http://www.gnu.org/licenses/gpl.html GNU GPL] バージョン3（もしくは、希望によってはそれ以降のバージョンのうちどれか）の定める条件の下で、再頒布または改変することができます。
+
+私の Flickr アカウントにある[http://www.flickr.com/photos/hawkexpress/ すべての写真]を、[http://creativecommons.org/licenses/by-nc-nd/3.0/ Creative Commons ライセンス（表示-非営利-改変禁止）] の定める条件の下で再配布することを許可します。
+
+<div align="right">[[メインページ]] >> [[PoIC とは？]]</div>
